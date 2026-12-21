@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>摸鱼医院 · Moyu Hospital</title>
+  <meta name="description" content="从空院开始，经营一家专治怪病的像素医院。Build your own pixel hospital and cure curious illnesses.">
+  <meta property="og:image" content="https://bennix.github.io/MoyuHosiplital/assets/trailer-cover.png">
+  <link rel="icon" href="assets/logo.png">
+  <link rel="stylesheet" href="landing.css">
+  <script defer src="landing.js"></script>
+</head>
+<body>
+<header>
+  <nav class="wrap">
+    <a href="./" class="brand"><img src="assets/logo.png" alt=""><b data-en="Moyu Hospital">摸鱼医院</b></a>
+    <a href="#guide" data-en="How to play">玩法介绍</a>
+    <a href="https://github.com/bennix/MoyuHosiplital" target="_blank" rel="noopener" class="repo">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.8-1.3-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.9 2.8 1.4 3.5 1.1.1-.8.4-1.4.8-1.6-2.7-.3-5.5-1.4-5.5-6 0-1.3.5-2.4 1.3-3.2-.1-.3-.6-1.6.1-3.2 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.6.2 2.9.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.7-5.5 6 .5.4.9 1.1.9 2.2v3.1c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg>
+      <span>GitHub</span>
+    </a>
+    <button id="language" data-en="中文" lang="en">English</button>
+  </nav>
+</header>
+<main>
+  <section class="sky">
+    <div class="clouds" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <div class="town" aria-hidden="true"></div>
+    <div class="cast" aria-hidden="true">
+      <img class="doctor" src="assets/heroDoc.png" alt=""><img class="nurse" src="assets/medic.png" alt=""><img class="koi" src="assets/koi.png" alt=""><img class="big" src="assets/patient.png" alt=""><img class="ice" src="assets/frozen.png" alt=""><img class="hair" src="assets/popcorn.png" alt="">
+    </div>
+    <div class="wrap hero">
+      <div class="intro">
+        <h1><span class="zh-title">摸鱼<em>医院</em></span><span class="en-title">MOYU <em>HOSPITAL</em></span></h1>
+        <div class="quote"><img src="assets/sound.png" alt=""><span data-en="“Please don’t die in the lobby.”">“请病人不要死在大厅。”</span></div>
+        <p data-en="An empty hospital. A runaway koi. A waiting room full of inflated heads. Hire a team and turn one tiny clinic into four bustling hospitals.">空荡荡的大厅，溜出前台的锦鲤，还有一群脑袋大到进不了门的病人。招兵买马，把小诊所开成四家医院。</p>
+        <div class="actions">
+          <a class="btn play" href="play.html" data-play><i></i><span data-en="Play now">立即开诊</span></a>
+          <a class="btn download" href="摸鱼医院.html" download="摸鱼医院.html"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M10 2h4v10h3V9h3v4h-3v3h-3v3h-4v-3H7v-3H4V9h3v3h3zM2 17h3v3h14v-3h3v6H2z"/></svg><span data-en="Offline game">离线下载</span></a>
+        </div>
+      </div>
+      <div class="cabinet" id="trailer">
+        <div class="bar"><i></i><b data-en="Gameplay trailer">实机预告片</b><span></span><time>00:30</time></div>
+        <div class="screen">
+          <video playsinline preload="none" controls poster="assets/trailer-cover.png" src="assets/moyu-trailer.mp4" aria-label="摸鱼医院 · Moyu Hospital"></video>
+          <button class="watch" aria-label="播放预告片 / Play trailer"><i></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="wrap guide" id="guide">
+    <h2><img src="assets/goal.png" alt=""><span data-en="Your first shift">新院长上岗指南</span></h2>
+    <div class="steps">
+      <article><div><img src="assets/desk.png" alt=""></div><h3 data-en="Open the doors">从空院开始</h3>
+        <p data-en="Build reception, a GP office and a pharmacy. Hire a receptionist, a doctor and a nurse. Your first patient arrives once all three are staffed.">先摆接待台，再建全科诊室和药房。分别招聘接待员、医生和护士，配齐人手后自动开业。</p></article>
+      <article><div><img src="assets/xray.png" alt=""></div><h3 data-en="Find a cure">给怪病开方</h3>
+        <p data-en="GPs send patients to specialists. Add CT or MRI with a radiographer. For Bubble Head, try a pin and a foot pump.">全科问诊后分流到专科。选建 CT 和核磁室，别忘了招影像技师。遇到泡泡头，就靠气压诊室的脚踏气泵。</p></article>
+      <article><div><img src="assets/study.png" alt=""></div><h3 data-en="Beat the queues">忙里偷个闲</h3>
+        <p data-en="Benches and vending machines keep patients happy. Research faster care, or catch the escaped koi for 15 seconds of double speed.">长椅和售货机能安抚排队的病人。研究快速分诊，或者逮住溜走的锦鲤，让全院接诊速度翻倍 15 秒。</p></article>
+      <article><div><img src="assets/site1.png" alt=""></div><h3 data-en="Grow to four sites">开到第四家</h3>
+        <p data-en="Set fees, cover daily wages and impress inspectors. After 50 cures, watch for land offers. You have 90 game seconds to decide.">调收费、发日薪、迎接巡查。累计治愈 50 人后，留意限时挂牌的分院地块，每次有 90 秒游戏时间做决定。</p></article>
+    </div>
+    <div class="keys"><div><kbd>Space</kbd><span data-en="Pause">暂停</span></div><div><kbd>1</kbd><kbd>2</kbd><kbd>3</kbd><span data-en="Speed">变速</span></div><div><kbd>R</kbd><span data-en="Rotate">旋转</span></div><div><kbd>Esc</kbd><span data-en="Cancel">取消</span></div></div>
+    <a class="btn play" href="play.html" data-play><i></i><span data-en="Play now">立即开诊</span></a>
+    <small data-en="Progress saves in this browser. The downloaded edition has a separate save.">进度保存在当前浏览器，离线版单独存档。</small>
+  </section>
+</main>
+<footer><img src="assets/logo.png" alt=""> MOYU HOSPITAL <span>·</span> <a href="https://github.com/bennix/MoyuHosiplital">GitHub ↗</a></footer>
+</body>
+</html>
